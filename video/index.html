@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KartLab – die App für Kartfahrer</title>
+<meta name="description" content="KartLab ist dein digitales Setup-Buch fürs Kart. Kostenlos im Google Play Store.">
+<meta property="og:title" content="KartLab – die App für Kartfahrer">
+<meta property="og:description" content="Nie wieder vergessen, was schnell war. Video ansehen und kostenlos im Play Store laden.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fsa-kartlab.github.io/kartlab-datenschutz/video/poster.jpg">
+<meta name="theme-color" content="#0d1729">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --bg:#0d1729; --card:#16223a; --text:#ffffff; --muted:#a9b4c8; --accent:#f26a1b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         line-height:1.5; -webkit-font-smoothing:antialiased; }
+  main { max-width:480px; margin:0 auto; padding:28px 20px 40px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+  header img { width:56px; height:56px; border-radius:14px; }
+  h1 { font-size:1.6rem; margin:0; line-height:1.15; }
+  .claim { color:var(--accent); font-weight:600; margin:2px 0 0; }
+  video { width:100%; aspect-ratio:9/16; border-radius:18px; background:#000; display:block;
+          box-shadow:0 10px 30px rgba(0,0,0,.35); }
+  .hint { color:var(--muted); font-size:.85rem; text-align:center; margin:8px 0 26px; }
+  .btn { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none;
+         font-weight:700; font-size:1.1rem; padding:16px; border-radius:14px; }
+  .btn:active { opacity:.85; }
+  .free { color:var(--muted); font-size:.9rem; text-align:center; margin:8px 0 30px; }
+  h2 { font-size:1.15rem; margin:0 0 12px; }
+  ul { list-style:none; padding:0; margin:0 0 30px; }
+  li { background:var(--card); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+  li b { display:block; }
+  li span { color:var(--muted); font-size:.92rem; }
+  footer { color:var(--muted); font-size:.8rem; text-align:center; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="KartLab Logo">
+    <div>
+      <h1>KartLab</h1>
+      <p class="claim">Nie wieder vergessen, was schnell war.</p>
+    </div>
+  </header>
+
+  <video controls playsinline preload="metadata" poster="poster.jpg">
+    <source src="kartlab-reel.mp4" type="video/mp4">
+    Dein Browser kann das Video nicht abspielen. <a href="kartlab-reel.mp4">Video herunterladen</a>
+  </video>
+  <p class="hint">Ton an für die Musik · ca. 1 Minute</p>
+
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.kartlab.app">Kostenlos im Google Play Store laden</a>
+  <p class="free">Für Android · funktioniert auch ohne Netz an der Strecke</p>
+
+  <h2>Was KartLab kann</h2>
+  <ul>
+    <li><b>Digitales Setup-Buch</b><span>Übersetzung, Reifen, Luftdruck, Achsvermessung und Notizen zu jeder Session.</span></li>
+    <li><b>64 Strecken in 3 Ländern</b><span>Deutschland, Italien und Belgien, mit Layout und Sektoren.</span></li>
+    <li><b>Wetter und Luftdichte</b><span>Bedingungen werden mitgespeichert, damit du Sessions fair vergleichen kannst.</span></li>
+    <li><b>Laptimer-Import</b><span>Rundenzeiten z. B. aus MyChron übernehmen, Best of trocken und nass.</span></li>
+    <li><b>Vergleich und Export</b><span>Sessions auf derselben Strecke vergleichen, Export als Excel-CSV.</span></li>
+  </ul>
+
+  <footer>
+    KartLab · FSA Racelab<br>
+    <a href="https://fsa-kartlab.github.io/kartlab-datenschutz/">Datenschutz</a>
+  </footer>
+</main>
+</body>
+</html>
