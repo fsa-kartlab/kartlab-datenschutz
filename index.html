@@ -185,9 +185,9 @@
 </table>
 <p>
   Die App verwendet <b>keine</b> Werbe-ID, liest <b>keine</b> Kontakte, keinen Kalender,
-  keine Telefonie- oder SMS-Daten und keine Geräte-Kennungen aus. Für die Cloud-Sicherung
-  wird kein Google-Konto des Geräts verwendet; die Anmeldung erfolgt mit einer E-Mail-Adresse,
-  die Sie selbst eingeben.
+  keine Telefonie- oder SMS-Daten und keine Geräte-Kennungen aus. Für Cloud-Sicherung und
+  Bestenliste melden Sie sich mit einem Google-Konto an, das Sie im Anmeldedialog von Android
+  selbst auswählen; ohne diese Anmeldung greift die App auf kein Google-Konto zu.
 </p>
 
 <h2>5. Wetterabruf bei Open-Meteo</h2>
@@ -244,8 +244,11 @@
 
 <h3>Anmeldung und Konto</h3>
 <p>
-  Für die Anmeldung geben Sie Ihre E-Mail-Adresse ein und erhalten einen Anmeldelink
-  (ohne Passwort). Ein Konto dürfen nur <b>volljährige Personen</b> anlegen, zum Beispiel
+  Die Anmeldung erfolgt mit „Über Google anmelden“: Sie wählen im Android-Dialog ein
+  Google-Konto aus. Google übermittelt dabei Ihre E-Mail-Adresse, Ihren Namen und, falls
+  vorhanden, die Adresse Ihres Profilbilds an Firebase Authentication. Ihr Google-Passwort
+  erhält die App nicht. Name und Profilbild werden in der App nicht angezeigt und nicht in
+  der Bestenliste verwendet. Ein Konto dürfen nur <b>volljährige Personen</b> anlegen, zum Beispiel
   Eltern, Fahrer ab 18 Jahren oder Mechaniker; die App fragt dies vor dem Anlegen ab.
   Das Hochladen beginnt erst, nachdem Sie den Schalter „Cloud-Sicherung“ eingeschaltet
   und damit der Speicherung zugestimmt haben.
@@ -255,7 +258,8 @@
 <table>
   <tr><th>Daten</th><th>Zweck</th></tr>
   <tr>
-    <td>E-Mail-Adresse, interne Kontonummer, Zeitpunkt der Anmeldungen</td>
+    <td>E-Mail-Adresse, Name und Profilbild-Adresse aus dem Google-Konto, interne
+        Kontonummer, Zeitpunkt der Anmeldungen</td>
     <td>Anmeldung und Zuordnung der Sicherung zu Ihrem Konto</td>
   </tr>
   <tr>
@@ -313,7 +317,7 @@
 </p>
 <p>
   Die App-Daten (Sessions, Strecken, Setups usw.) liegen in einer Firestore-Datenbank im
-  Rechenzentrum <b>Frankfurt am Main</b>. Die Anmeldedaten (E-Mail-Adresse, Kontonummer,
+  Rechenzentrum <b>Frankfurt am Main</b>. Die Anmeldedaten (E-Mail-Adresse, Name, Kontonummer,
   Anmeldezeitpunkte) verwaltet Firebase Authentication; sie können auch auf Servern von
   Google in den USA verarbeitet werden. Google LLC ist nach dem EU-US Data Privacy
   Framework zertifiziert, für das ein Angemessenheitsbeschluss der Europäischen Kommission
@@ -322,7 +326,8 @@
   <a href="https://firebase.google.com/terms/subprocessors">firebase.google.com/terms/subprocessors</a>.
 </p>
 <p>
-  Die Anmelde-E-Mails werden über den E-Mail-Versand von Firebase verschickt.
+  Für die Anmeldung über Google gilt zusätzlich die Datenschutzerklärung von Google
+  (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
 </p>
 
 <h3>Sicherheit</h3>
