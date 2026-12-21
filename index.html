@@ -63,8 +63,8 @@
 <p>
   Zusätzlich gibt es eine <b>freiwillige Cloud-Sicherung</b> mit Benutzerkonto
   (Abschnitt 6). Nur wenn Sie diese ausdrücklich einschalten, werden Ihre App-Daten
-  verschlüsselt übertragen und in einer privaten Datenbank in der EU gespeichert, auf die
-  nur Ihr Konto Zugriff hat.
+  verschlüsselt übertragen und in einer privaten Datenbank in der EU (Frankfurt am Main)
+  gespeichert, auf die nur Ihr Konto Zugriff hat. Fotos werden nicht hochgeladen.
 </p>
 <ul>
   <li>Ohne Cloud-Sicherung erhält der Anbieter dieser App <b>keine</b> Ihrer Daten – weder
@@ -132,7 +132,7 @@
   <tr>
     <td>Fotos, die Sie in der App auswählen (z.&nbsp;B. Rasterfoto der Achsmessung,
         Distanzscheiben, Reifenbild)</td>
-    <td>Dokumentation des Setups</td><td>lokal; mit Cloud-Sicherung auch in der Cloud</td>
+    <td>Dokumentation des Setups</td><td>nur lokal (werden nicht in die Cloud hochgeladen)</td>
   </tr>
   <tr>
     <td>Standortdaten (Koordinaten) bei Nutzung der optionalen Funktionen</td>
@@ -267,10 +267,6 @@
     <td>Sicherung und Abgleich zwischen Ihren Geräten</td>
   </tr>
   <tr>
-    <td>Fotos, die Sie in der App gespeichert haben (vor dem Hochladen verkleinert)</td>
-    <td>Sicherung und Abgleich</td>
-  </tr>
-  <tr>
     <td>Zeitpunkt der letzten Änderung je Datensatz</td>
     <td>Abgleich: der neueste Stand gewinnt</td>
   </tr>
@@ -281,7 +277,8 @@
   </tr>
 </table>
 <p>
-  Nicht hochgeladen werden Ihr aktueller Standort, Geräte-Kennungen, Kontakte oder
+  Nicht hochgeladen werden <b>Fotos</b> (sie bleiben nur auf dem Gerät; sichern Sie sie bei
+  Bedarf über „Backup exportieren“), Ihr aktueller Standort, Geräte-Kennungen, Kontakte oder
   sonstige Inhalte Ihres Geräts. Technische Hilfswerte der App (z.&nbsp;B. angefangene
   Entwürfe) bleiben lokal.
 </p>
@@ -303,29 +300,34 @@
 
 <h3>Dienstleister (Auftragsverarbeiter) und Speicherort</h3>
 <p>
-  Datenbank, Anmeldung und Dateispeicher werden von <b>Supabase</b> betrieben
-  (Supabase Pte. Ltd., Singapur, mit Supabase, Inc., USA, für Support und Betrieb). Mit
-  Supabase besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Die Daten
-  werden in einem Rechenzentrum in der <b>EU (Frankfurt am Main)</b> gespeichert,
-  das von Amazon Web Services als Unterauftragnehmer betrieben wird; auch die
-  täglichen Sicherungskopien liegen dort.
+  Datenbank und Anmeldung werden über <b>Google Firebase</b> betrieben (Cloud Firestore und
+  Firebase Authentication; Vertragspartner für Nutzer in der EU ist die Google Ireland
+  Limited, Gordon House, Barrow Street, Dublin 4, Irland). Mit Google besteht ein Vertrag
+  zur Auftragsverarbeitung nach Art. 28 DSGVO
+  (<a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing
+  and Security Terms</a>). Google verwendet die Daten nur in unserem Auftrag und nicht für
+  eigene Zwecke wie Werbung.
 </p>
 <p>
-  Ein Zugriff aus Drittländern (Singapur, USA) ist nur im Einzelfall für Support und
-  Betrieb möglich. Hierfür hat Supabase die Standardvertragsklauseln der Europäischen
-  Kommission (Art. 46 Abs. 2 lit. c DSGVO) vereinbart und ergänzende Schutzmaßnahmen wie
-  Verschlüsselung und protokollierte, beschränkte Zugriffe getroffen
-  (<a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>).
+  Die App-Daten (Sessions, Strecken, Setups usw.) liegen in einer Firestore-Datenbank im
+  Rechenzentrum <b>Frankfurt am Main</b>. Die Anmeldedaten (E-Mail-Adresse, Kontonummer,
+  Anmeldezeitpunkte) verwaltet Firebase Authentication; sie können auch auf Servern von
+  Google in den USA verarbeitet werden. Google LLC ist nach dem EU-US Data Privacy
+  Framework zertifiziert, für das ein Angemessenheitsbeschluss der Europäischen Kommission
+  besteht (Art. 45 DSGVO); ergänzend gelten die Standardvertragsklauseln
+  (Art. 46 Abs. 2 lit. c DSGVO). Die Liste der Unterauftragsverarbeiter von Google steht unter
+  <a href="https://firebase.google.com/terms/subprocessors">firebase.google.com/terms/subprocessors</a>.
 </p>
 <p>
-  Die Anmelde-E-Mails werden über den E-Mail-Versand von Supabase verschickt.
+  Die Anmelde-E-Mails werden über den E-Mail-Versand von Firebase verschickt.
 </p>
 
 <h3>Sicherheit</h3>
 <p>
   Alle Verbindungen sind per HTTPS verschlüsselt, die Daten werden auf den Servern
-  verschlüsselt gespeichert. Zugriffsregeln in der Datenbank stellen sicher, dass jedes
-  Konto nur seine eigenen Daten lesen und ändern kann.
+  verschlüsselt gespeichert. Zugriffsregeln der Datenbank (Firestore Security Rules) stellen
+  sicher, dass jedes Konto nur seine eigenen Daten lesen und ändern kann. Die App hält eine
+  lokale Kopie vor und gleicht Änderungen ab, sobald wieder Netz da ist.
 </p>
 
 <h3>Kein Teilen mit anderen Nutzern</h3>
@@ -409,11 +411,10 @@
       löschen; Ihr Konto bleibt dann bestehen, das Hochladen ist ausgeschaltet.</li>
   <li><b>Konto löschen:</b> in der App oder ohne App über
       <a href="https://fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen/">fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen</a>.
-      Dabei werden Konto, E-Mail-Adresse, alle Daten und Fotos sofort gelöscht. Es bleibt
-      nur ein Zähler ohne Personenbezug (Datum und Anzahl gelöschter Einträge).</li>
-  <li>In den täglichen Sicherungskopien des Dienstleisters können gelöschte Daten noch
-      bis zu 7 Tage enthalten sein; danach werden sie automatisch überschrieben.
-      Server-Protokolle werden nach spätestens 90 Tagen gelöscht.</li>
+      Dabei werden Konto, E-Mail-Adresse und alle Cloud-Daten sofort gelöscht.</li>
+  <li>Aus den internen Systemen und Sicherungen von Google werden gelöschte Daten nach
+      dessen Auftragsverarbeitungsbedingungen spätestens nach 180 Tagen endgültig
+      entfernt.</li>
   <li>Wird die Cloud-Sicherung eingestellt, werden Sie vorher informiert und haben
       ausreichend Zeit, Ihre Daten zu exportieren; danach werden alle Cloud-Daten gelöscht.</li>
 </ul>
