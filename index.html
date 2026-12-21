@@ -49,7 +49,7 @@
 <h1>Datenschutzerklärung für die App KartLab</h1>
 <div class="meta">
   App: <b>KartLab</b> · Paketname <code>com.kartlab.app</code> · Android<br>
-  Stand: 11. September 2026
+  Stand: 21. Dezember 2026
 </div>
 
 
@@ -57,16 +57,28 @@
 <h2>1. Kurzfassung</h2>
 <p>
   KartLab ist ein Setup- und Rundenzeiten-Protokoll für den Kartsport. Die App
-  speichert alle Eingaben <b>ausschließlich lokal auf dem Gerät</b>. Es gibt kein
-  Benutzerkonto, keine Anmeldung, keinen Server des Anbieters und keine Cloud-Synchronisation.
+  speichert alle Eingaben <b>grundsätzlich lokal auf dem Gerät</b> und ist ohne Konto,
+  ohne Anmeldung und ohne Internet voll nutzbar.
+</p>
+<p>
+  Zusätzlich gibt es eine <b>freiwillige Cloud-Sicherung</b> mit Benutzerkonto
+  (Abschnitt 6). Nur wenn Sie diese ausdrücklich einschalten, werden Ihre App-Daten
+  verschlüsselt übertragen und in einer privaten Datenbank in der EU gespeichert, auf die
+  nur Ihr Konto Zugriff hat.
 </p>
 <ul>
-  <li>Der Anbieter dieser App erhält <b>keine</b> Ihrer Daten – weder Sessions, Setups,
-      Rundenzeiten, Fotos noch Standortdaten.</li>
+  <li>Ohne Cloud-Sicherung erhält der Anbieter dieser App <b>keine</b> Ihrer Daten – weder
+      Sessions, Setups, Rundenzeiten, Fotos noch Standortdaten.</li>
+  <li>Mit Cloud-Sicherung werden Ihre Daten nur zur Sicherung und zum Abgleich zwischen
+      Ihren Geräten gespeichert. Sie werden <b>nicht</b> mit anderen Nutzern geteilt,
+      nicht ausgewertet und nicht verkauft.</li>
+  <li>Die Cloud-Sicherung ist zunächst kostenlos und wird <b>später voraussichtlich
+      kostenpflichtig</b>. Sie werden vorher informiert; ohne Ihre Zustimmung entstehen
+      keine Kosten (Abschnitt 7).</li>
   <li>Es findet <b>kein</b> Tracking, <b>keine</b> Analyse, <b>keine</b> Werbung und
       <b>kein</b> Crash-Reporting durch Dritte statt.</li>
-  <li>Eine Internetverbindung wird nur für <b>einen einzigen, optionalen Zweck</b> genutzt:
-      den Wetterabruf bei Open-Meteo.</li>
+  <li>Eine Internetverbindung wird nur für <b>zwei optionale Zwecke</b> genutzt:
+      den Wetterabruf bei Open-Meteo und, falls eingeschaltet, die Cloud-Sicherung.</li>
   <li>Die Standortberechtigung ist <b>optional</b> und wird nur für Wetter, Streckenerkennung
       und die GPS-Aufzeichnung eines Streckenlayouts verwendet – immer nur auf dem Gerät.</li>
 </ul>
@@ -97,45 +109,49 @@
   Alle nachfolgend genannten Daten geben Sie selbst ein oder lösen deren Erhebung selbst aus.
   Sie werden in der lokalen Datenbank der App auf Ihrem Gerät gespeichert (IndexedDB innerhalb
   des App-eigenen, durch Android geschützten Speicherbereichs). Eine Übermittlung an den
-  Anbieter oder an Dritte erfolgt nicht.
+  Anbieter oder an Dritte erfolgt nicht – mit Ausnahme des Wetterabrufs (Abschnitt 5) und
+  der Cloud-Sicherung, wenn Sie diese einschalten (Abschnitt 6).
 </p>
 <table>
   <tr><th>Daten</th><th>Zweck</th><th>Speicherort</th></tr>
   <tr>
-    <td>Fahrername(n) und Startnummer(n), bis zu drei Fahrer je Session</td>
-    <td>Zuordnung der Rundenzeiten</td><td>nur lokal</td>
+    <td>Fahrername(n) und Startnummer(n), bis zu drei Fahrer je Session, sowie
+        optional Namen und Rundenzeiten von Konkurrenten</td>
+    <td>Zuordnung und Vergleich der Rundenzeiten</td><td>lokal; mit Cloud-Sicherung auch in der Cloud</td>
   </tr>
   <tr>
     <td>Session-Daten: Datum, Uhrzeit, Strecke, Session-Typ, Setup-Werte,
         Rundenzeiten und Sektorzeiten, Kurven-Feedback, Notizen</td>
-    <td>Protokoll und eigene Auswertung</td><td>nur lokal</td>
+    <td>Protokoll und eigene Auswertung</td><td>lokal; mit Cloud-Sicherung auch in der Cloud</td>
   </tr>
   <tr>
     <td>Wetterdaten (Lufttemperatur, Feuchte, Druck, Wind, Bewölkung) und
         daraus berechnete Luftdichte</td>
-    <td>Bezug der Motorabstimmung zu den Bedingungen</td><td>nur lokal</td>
+    <td>Bezug der Motorabstimmung zu den Bedingungen</td><td>lokal; mit Cloud-Sicherung auch in der Cloud</td>
   </tr>
   <tr>
     <td>Fotos, die Sie in der App auswählen (z.&nbsp;B. Rasterfoto der Achsmessung,
         Distanzscheiben, Reifenbild)</td>
-    <td>Dokumentation des Setups</td><td>nur lokal</td>
+    <td>Dokumentation des Setups</td><td>lokal; mit Cloud-Sicherung auch in der Cloud</td>
   </tr>
   <tr>
     <td>Standortdaten (Koordinaten) bei Nutzung der optionalen Funktionen</td>
     <td>Wetter am Ort, Vorauswahl der Strecke, GPS-Aufzeichnung eines Streckenlayouts,
         Speichern der Streckenkoordinate</td>
-    <td>nur lokal; Koordinaten werden für den Wetterabruf an Open-Meteo übermittelt
-        (siehe Abschnitt 5)</td>
+    <td>lokal; Koordinaten werden für den Wetterabruf an Open-Meteo übermittelt
+        (siehe Abschnitt 5). Mit Cloud-Sicherung werden gespeicherte Strecken­koordinaten
+        und aufgezeichnete Streckenlayouts mitgesichert, nicht aber Ihr laufender
+        Aufenthaltsort.</td>
   </tr>
   <tr>
     <td>Einstellungen (z.&nbsp;B. markierte Setup-Felder, Sniper-Rastervorlage)</td>
-    <td>Bedienung der App</td><td>nur lokal</td>
+    <td>Bedienung der App</td><td>lokal; mit Cloud-Sicherung auch in der Cloud</td>
   </tr>
 </table>
 <p>
   Ob es sich bei diesen Angaben um personenbezogene Daten handelt, hängt von Ihren Eingaben ab
-  (etwa dem Namen eines Fahrers). Da die Daten das Gerät nicht verlassen, verarbeitet sie
-  ausschließlich Sie selbst als Nutzer.
+  (etwa dem Namen eines Fahrers). Solange Sie die Cloud-Sicherung nicht nutzen, verlassen
+  die Daten das Gerät nicht und werden ausschließlich von Ihnen selbst verarbeitet.
 </p>
 
 <h2>4. Berechtigungen der App</h2>
@@ -143,9 +159,10 @@
   <tr><th>Berechtigung</th><th>Wofür</th><th>Pflicht?</th></tr>
   <tr>
     <td>Internet (<code>INTERNET</code>)</td>
-    <td>ausschließlich Abruf der Wetterdaten bei Open-Meteo</td>
+    <td>Abruf der Wetterdaten bei Open-Meteo und – nur wenn eingeschaltet – die
+        Cloud-Sicherung</td>
     <td>keine Abfrage durch Android; ohne Internet funktioniert die App vollständig,
-        nur der Wetterabruf entfällt</td>
+        nur Wetterabruf und Abgleich entfallen</td>
   </tr>
   <tr>
     <td>Standort (<code>ACCESS_FINE_LOCATION</code>,
@@ -165,10 +182,12 @@
 </table>
 <p>
   Die App verwendet <b>keine</b> Werbe-ID, liest <b>keine</b> Kontakte, keinen Kalender,
-  keine Telefonie- oder SMS-Daten und keine Geräte-Kennungen aus.
+  keine Telefonie- oder SMS-Daten und keine Geräte-Kennungen aus. Für die Cloud-Sicherung
+  wird kein Google-Konto des Geräts verwendet; die Anmeldung erfolgt mit einer E-Mail-Adresse,
+  die Sie selbst eingeben.
 </p>
 
-<h2>5. Der einzige externe Dienst: Wetterabruf bei Open-Meteo</h2>
+<h2>5. Wetterabruf bei Open-Meteo</h2>
 <p>
   Wenn Sie den Wetterabruf nutzen – manuell über die Schaltfläche „Wetter automatisch
   abrufen“ oder automatisch beim Anlegen einer neuen Session – stellt die App eine
@@ -182,8 +201,8 @@
       (Zeitpunkt, angefragte Adresse).</li>
 </ul>
 <p>
-  Ein Benutzerkonto, ein API-Schlüssel oder eine Kennung der App oder des Geräts wird
-  <b>nicht</b> übertragen. Die Anfragen enthalten nichts aus Ihrem Setup-Protokoll.
+  Ihr Benutzerkonto, ein API-Schlüssel oder eine Kennung der App oder des Geräts wird
+  <b>nicht</b> an Open-Meteo übertragen. Die Anfragen enthalten nichts aus Ihrem Setup-Protokoll.
 </p>
 <h3>Anbieter und Rechtsgrundlage</h3>
 <p>
@@ -206,7 +225,137 @@
   Datenübermittlung statt.
 </p>
 
-<h2>6. Keine Werbung, kein Tracking, keine Analyse</h2>
+<h2>6. Optionale Cloud-Sicherung mit Benutzerkonto</h2>
+<div class="box">
+  Die Cloud-Sicherung ist <b>freiwillig</b> und standardmäßig <b>ausgeschaltet</b>. Ohne
+  Konto bleibt alles wie in den Abschnitten 3 bis 5 beschrieben nur auf Ihrem Gerät.
+</div>
+
+<h3>Wozu</h3>
+<p>
+  Mit der Cloud-Sicherung können Sie Ihre Aufzeichnungen sichern, nach einem Gerätewechsel
+  oder einer Neuinstallation wiederherstellen und zwischen mehreren eigenen Geräten
+  abgleichen. Andere Nutzer sehen Ihre Daten nicht. Der Anbieter wertet die Inhalte nicht
+  aus und nutzt sie nicht für andere Zwecke.
+</p>
+
+<h3>Anmeldung und Konto</h3>
+<p>
+  Für die Anmeldung geben Sie Ihre E-Mail-Adresse ein und erhalten einen Anmeldelink
+  (ohne Passwort). Ein Konto dürfen nur <b>volljährige Personen</b> anlegen, zum Beispiel
+  Eltern, Fahrer ab 18 Jahren oder Mechaniker; die App fragt dies vor dem Anlegen ab.
+  Das Hochladen beginnt erst, nachdem Sie den Schalter „Cloud-Sicherung“ eingeschaltet
+  und damit der Speicherung zugestimmt haben.
+</p>
+
+<h3>Welche Daten gespeichert werden</h3>
+<table>
+  <tr><th>Daten</th><th>Zweck</th></tr>
+  <tr>
+    <td>E-Mail-Adresse, interne Kontonummer, Zeitpunkt der Anmeldungen</td>
+    <td>Anmeldung und Zuordnung der Sicherung zu Ihrem Konto</td>
+  </tr>
+  <tr>
+    <td>Zustimmungen mit Zeitpunkt und Version des Zustimmungstextes; Bestätigung
+        der Volljährigkeit</td>
+    <td>Nachweis Ihrer Einwilligung</td>
+  </tr>
+  <tr>
+    <td>Kopie Ihrer App-Daten: Sessions (inkl. Fahrernamen, Startnummern,
+        Rundenzeiten und ggf. Namen und Zeiten von Konkurrenten), Strecken und
+        Streckenlayouts, Basis-Setups, Wiki-Einträge, ausgewählte Einstellungen</td>
+    <td>Sicherung und Abgleich zwischen Ihren Geräten</td>
+  </tr>
+  <tr>
+    <td>Fotos, die Sie in der App gespeichert haben (vor dem Hochladen verkleinert)</td>
+    <td>Sicherung und Abgleich</td>
+  </tr>
+  <tr>
+    <td>Zeitpunkt der letzten Änderung je Datensatz</td>
+    <td>Abgleich: der neueste Stand gewinnt</td>
+  </tr>
+  <tr>
+    <td>Technische Verbindungsdaten (IP-Adresse, Zeitpunkt, Art der Anfrage) in
+        Server-Protokollen</td>
+    <td>Betrieb, Fehlersuche und Abwehr von Missbrauch</td>
+  </tr>
+</table>
+<p>
+  Nicht hochgeladen werden Ihr aktueller Standort, Geräte-Kennungen, Kontakte oder
+  sonstige Inhalte Ihres Geräts. Technische Hilfswerte der App (z.&nbsp;B. angefangene
+  Entwürfe) bleiben lokal.
+</p>
+<p>
+  <b>Daten anderer Personen:</b> Wenn Sie Namen von Fahrern oder Konkurrenten eintragen,
+  werden diese mitgesichert. Bitte tragen Sie nur ein, was Sie für Ihr Protokoll
+  wirklich brauchen; ein Kürzel oder eine Startnummer genügt oft.
+</p>
+
+<h3>Rechtsgrundlage</h3>
+<p>
+  Die Verarbeitung erfolgt zur Bereitstellung der von Ihnen gewünschten Cloud-Sicherung
+  (Art. 6 Abs. 1 lit. b DSGVO). Für Angaben über andere Personen (etwa Namen von
+  Konkurrenten) stützt sie sich auf das berechtigte Interesse an einer vollständigen
+  Sicherung Ihres Protokolls (Art. 6 Abs. 1 lit. f DSGVO); diese Daten sind nur für Ihr
+  Konto sichtbar. Server-Protokolle beruhen auf dem berechtigten Interesse am sicheren
+  Betrieb (Art. 6 Abs. 1 lit. f DSGVO).
+</p>
+
+<h3>Dienstleister (Auftragsverarbeiter) und Speicherort</h3>
+<p>
+  Datenbank, Anmeldung und Dateispeicher werden von <b>Supabase</b> betrieben
+  (Supabase Pte. Ltd., Singapur, mit Supabase, Inc., USA, für Support und Betrieb). Mit
+  Supabase besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Die Daten
+  werden in einem Rechenzentrum in der <b>EU (Frankfurt am Main)</b> gespeichert,
+  das von Amazon Web Services als Unterauftragnehmer betrieben wird; auch die
+  täglichen Sicherungskopien liegen dort.
+</p>
+<p>
+  Ein Zugriff aus Drittländern (Singapur, USA) ist nur im Einzelfall für Support und
+  Betrieb möglich. Hierfür hat Supabase die Standardvertragsklauseln der Europäischen
+  Kommission (Art. 46 Abs. 2 lit. c DSGVO) vereinbart und ergänzende Schutzmaßnahmen wie
+  Verschlüsselung und protokollierte, beschränkte Zugriffe getroffen
+  (<a href="https://supabase.com/legal/dpa">supabase.com/legal/dpa</a>).
+</p>
+<p>
+  Die Anmelde-E-Mails werden über den E-Mail-Versand von Supabase verschickt.
+</p>
+
+<h3>Sicherheit</h3>
+<p>
+  Alle Verbindungen sind per HTTPS verschlüsselt, die Daten werden auf den Servern
+  verschlüsselt gespeichert. Zugriffsregeln in der Datenbank stellen sicher, dass jedes
+  Konto nur seine eigenen Daten lesen und ändern kann.
+</p>
+
+<h3>Kein Teilen mit anderen Nutzern</h3>
+<p>
+  Eine gemeinsame Auswertung über mehrere Nutzer (etwa anonyme Durchschnittswerte je
+  Strecke) findet derzeit <b>nicht</b> statt und ist technisch gesperrt. Sollte sie
+  künftig angeboten werden, geschieht das nur mit einer eigenen, gesonderten
+  Einwilligung und nach vorheriger Änderung dieser Erklärung.
+</p>
+
+<h2>7. Kosten der Cloud-Sicherung</h2>
+<div class="box">
+  Die Cloud-Sicherung ist zunächst <b>kostenlos</b>. Weil der Betrieb der Server laufende
+  Kosten verursacht, wird sie <b>später voraussichtlich kostenpflichtig</b>.
+</div>
+<ul>
+  <li>Sie werden mindestens einen Monat vorher in der App informiert. Eine kostenlose
+      Nutzung wird <b>nicht</b> automatisch in ein kostenpflichtiges Angebot umgewandelt;
+      Kosten entstehen nur, wenn Sie aktiv zustimmen.</li>
+  <li>Wenn Sie nicht zahlen möchten, können Sie Ihre Daten jederzeit über die
+      Backup-Funktion exportieren und die Cloud-Kopie löschen. Die lokale Nutzung der App
+      bleibt davon unberührt.</li>
+  <li>Eine Bezahlung würde über Google Play abgewickelt. Zahlungsdaten verarbeitet dann
+      Google in eigener Verantwortung (Abschnitt 9); der Anbieter erhält keine
+      Zahlungsdaten wie Karten- oder Kontonummern, sondern nur eine Bestätigung, ob ein
+      Abonnement besteht.</li>
+  <li>Vor Einführung der Bezahlfunktion wird diese Erklärung entsprechend ergänzt.</li>
+</ul>
+
+<h2>8. Keine Werbung, kein Tracking, keine Analyse</h2>
 <p>
   In der App sind <b>keine</b> Werbenetzwerke, Analyse-SDKs, Crash-Reporting-Dienste,
   Social-Media-Plugins oder Tracking-Bibliotheken eingebunden. Es werden keine Profile
@@ -221,7 +370,7 @@
   soweit erforderlich – eine Einwilligung eingeholt.
 </p>
 
-<h2>7. Verteilung über Google Play</h2>
+<h2>9. Verteilung über Google Play</h2>
 <p>
   Die App wird über Google Play verteilt. Beim Herunterladen, Aktualisieren und
   Installieren verarbeitet Google Daten (unter anderem Ihr Google-Konto, Gerätedaten und
@@ -236,21 +385,40 @@
   sowie von Nutzern freiwillig abgegebene Bewertungen.
 </p>
 
-<h2>8. Speicherdauer und Löschung</h2>
+<h2>10. Speicherdauer und Löschung</h2>
+<h3>Auf dem Gerät</h3>
 <ul>
   <li>Alle Daten bleiben so lange auf dem Gerät, bis Sie sie in der App löschen
       (einzelne Session, Strecke, Foto oder Wiki-Eintrag) oder die App-Daten über die
       Android-Einstellungen löschen.</li>
-  <li><b>Wird die App deinstalliert, werden alle Daten gelöscht.</b> Es gibt keine Kopie
-      beim Anbieter und keine Wiederherstellungsmöglichkeit. Nutzen Sie die Backup-Funktion
-      (Daten → „Backup exportieren“), wenn Sie Ihre Aufzeichnungen behalten wollen.</li>
+  <li><b>Wird die App deinstalliert, werden alle Daten auf dem Gerät gelöscht.</b> Ohne
+      Cloud-Sicherung gibt es keine Kopie beim Anbieter und keine Wiederherstellungsmöglichkeit.
+      Nutzen Sie die Backup-Funktion (Daten → „Backup exportieren“) oder die Cloud-Sicherung,
+      wenn Sie Ihre Aufzeichnungen behalten wollen.</li>
   <li>Ein exportiertes Backup liegt dort, wo Sie es über den Android-Dateidialog abgelegt
       haben – etwa im Download-Ordner oder in einem Cloud-Speicher Ihrer Wahl. Für diese
       Datei sind allein Sie verantwortlich; sie ist nicht verschlüsselt.</li>
-  <li>Beim Anbieter fallen keine Daten an und werden daher auch keine gespeichert.</li>
+</ul>
+<h3>In der Cloud (nur mit Cloud-Sicherung)</h3>
+<ul>
+  <li>Die Cloud-Kopie bleibt gespeichert, bis Sie sie löschen. Löschen Sie in der App einen
+      einzelnen Eintrag, wird er auch in der Cloud geleert; ein Löschvermerk ohne Inhalt
+      bleibt bis zu 90 Tage bestehen, damit der Eintrag auf Ihren anderen Geräten ebenfalls
+      verschwindet.</li>
+  <li><b>Cloud-Kopie löschen:</b> In der App können Sie alle hochgeladenen Daten auf einmal
+      löschen; Ihr Konto bleibt dann bestehen, das Hochladen ist ausgeschaltet.</li>
+  <li><b>Konto löschen:</b> in der App oder ohne App über
+      <a href="https://fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen/">fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen</a>.
+      Dabei werden Konto, E-Mail-Adresse, alle Daten und Fotos sofort gelöscht. Es bleibt
+      nur ein Zähler ohne Personenbezug (Datum und Anzahl gelöschter Einträge).</li>
+  <li>In den täglichen Sicherungskopien des Dienstleisters können gelöschte Daten noch
+      bis zu 7 Tage enthalten sein; danach werden sie automatisch überschrieben.
+      Server-Protokolle werden nach spätestens 90 Tagen gelöscht.</li>
+  <li>Wird die Cloud-Sicherung eingestellt, werden Sie vorher informiert und haben
+      ausreichend Zeit, Ihre Daten zu exportieren; danach werden alle Cloud-Daten gelöscht.</li>
 </ul>
 
-<h2>9. Ihre Rechte</h2>
+<h2>11. Ihre Rechte</h2>
 <p>
   Ihnen stehen nach der DSGVO die Rechte auf Auskunft (Art. 15), Berichtigung (Art. 16),
   Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit
@@ -259,22 +427,25 @@
   Wohnsitzes.
 </p>
 <div class="box">
-  <b>Praktischer Hinweis:</b> Da der Anbieter keine Ihrer Daten erhält, kann er zu Ihren
-  App-Inhalten keine Auskunft geben und sie auch nicht löschen. Beides können Sie direkt
-  und vollständig selbst tun: Auskunft und Übertragbarkeit über
+  <b>Praktischer Hinweis:</b> Ohne Cloud-Sicherung erhält der Anbieter keine Ihrer Daten
+  und kann zu Ihren App-Inhalten weder Auskunft geben noch sie löschen. Mit Cloud-Sicherung
+  können Sie sich an die unten genannte Adresse wenden; schneller geht es auch hier selbst: Auskunft und Übertragbarkeit über
   <i>Daten → Backup exportieren</i> (maschinenlesbares JSON) bzw.
   <i>Sessions als CSV</i>, Löschung über die Löschfunktionen in der App oder über
-  <i>Android-Einstellungen → Apps → KartLab → Speicher → Daten löschen</i>.
+  <i>Android-Einstellungen → Apps → KartLab → Speicher → Daten löschen</i>; Cloud-Kopie
+  und Konto löschen Sie wie in Abschnitt 10 beschrieben. Eine erteilte Einwilligung zur
+  Cloud-Sicherung können Sie jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie
+  den Schalter ausschalten.
 </div>
 <p>
   Für Anfragen zu dieser Erklärung: fsa.kartlab@gmail.com.
 </p>
 
-<h2>10. Datensicherheit</h2>
+<h2>12. Datensicherheit</h2>
 <p>
   Die Daten liegen im App-eigenen Speicherbereich, den Android gegenüber anderen Apps
   abschirmt; auf einem verschlüsselten Gerät sind sie Teil der Geräteverschlüsselung.
-  Der Wetterabruf erfolgt ausschließlich über HTTPS. Die Inhalte der App werden lokal
+  Wetterabruf und Cloud-Sicherung erfolgen ausschließlich über HTTPS. Die Inhalte der App werden lokal
   über eine abgesicherte Herkunft (<code>https://kart.local/</code>, nur innerhalb der App)
   ausgeliefert; es werden keine Inhalte Dritter geladen.
 </p>
@@ -283,24 +454,28 @@
   Systemaktualisierungen und den Umgang mit exportierten Backups sind Sie selbst.
 </p>
 
-<h2>11. Kinder und Jugendliche</h2>
+<h2>13. Kinder und Jugendliche</h2>
 <p>
   Die App richtet sich an Kartsportler und deren Eltern und ist nicht auf Kinder unter
   13 Jahren ausgerichtet. Werden Daten Minderjähriger eingetragen – etwa der Name eines
-  jugendlichen Fahrers –, geschieht dies durch den Nutzer selbst, und die Daten verbleiben
-  auf dem Gerät. Eine Erhebung von Daten über Kinder durch den Anbieter findet nicht statt.
+  jugendlichen Fahrers –, geschieht dies durch den Nutzer selbst. Ohne Cloud-Sicherung
+  verbleiben die Daten auf dem Gerät. Ein Konto für die Cloud-Sicherung können nur
+  Volljährige anlegen, etwa die Eltern; eingetragene Namen Minderjähriger sind dann nur
+  für dieses Konto sichtbar und werden nie mit anderen geteilt.
 </p>
 
-<h2>12. Änderungen dieser Erklärung</h2>
+<h2>14. Änderungen dieser Erklärung</h2>
 <p>
   Diese Erklärung wird angepasst, wenn sich die App ändert – insbesondere, falls künftig
-  weitere Dienste, eine Synchronisation oder Werbung eingebunden werden. Es gilt jeweils
+  weitere Dienste, eine Bezahlfunktion, eine gemeinsame Auswertung oder Werbung eingebunden
+  werden. Wesentliche Änderungen, die die Cloud-Sicherung betreffen, werden in der App
+  angekündigt. Es gilt jeweils
   die auf dieser Seite veröffentlichte Fassung; der Stand ist oben angegeben.
 </p>
 
 <footer>
   KartLab · FSA RaceLab · Paketname <code>com.kartlab.app</code> ·
-  Stand 11.09.2026
+  Stand 21.12.2026
 </footer>
 
 </div>
