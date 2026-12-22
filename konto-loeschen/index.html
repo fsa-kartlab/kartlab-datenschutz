@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konto löschen – KartLab (FSA RaceLab)</title>
+<style>
+  :root{
+    --bg:#ffffff; --tx:#1b1f26; --dim:#5b6270; --line:#e2e5ea;
+    --acc:#ff6a00; --card:#f7f8fa;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#12141a; --tx:#e8eaee; --dim:#9aa2b1; --line:#2a2e38;
+           --acc:#ff8a3d; --card:#191c23; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);
+    font:16px/1.6 -apple-system,"Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:28px;line-height:1.25;margin:0 0 6px}
+  .brand{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+  .meta{color:var(--dim);font-size:14px;margin:10px 0 26px;
+    border-bottom:2px solid var(--acc);padding-bottom:16px}
+  h2{font-size:19px;margin:34px 0 8px;padding-top:4px}
+  h3{font-size:16px;margin:22px 0 6px}
+  p,li{margin:0 0 10px}
+  ul{padding-left:22px}
+  a{color:var(--acc)}
+  .box{background:var(--card);border-left:3px solid var(--acc);
+    border-radius:6px;padding:14px 16px;margin:14px 0}
+  .todo{background:#fff6f5;border-left:3px solid #e2453c;color:#7a1c16;
+    border-radius:6px;padding:14px 16px;margin:14px 0;font-size:15px}
+  @media (prefers-color-scheme: dark){ .todo{background:#2a1614;color:#ffc9c3} }
+  table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 16px;
+    display:block;overflow-x:auto}
+  th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;
+    border-bottom:1px solid var(--line)}
+  th{color:var(--dim);font-weight:600}
+  code{font-family:ui-monospace,Consolas,monospace;font-size:14px;
+    background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);
+    color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="brand">FSA RaceLab</div>
+<h1>KartLab-Konto und Cloud-Daten löschen</h1>
+<div class="meta">App: KartLab (Android) · Anbieter: FSA RaceLab · Stand: 22. Dezember 2026</div>
+
+<p>
+  Ein Konto gibt es in KartLab nur, wenn Sie die freiwillige Cloud-Sicherung, die
+  Online-Bestenliste oder das Teilen von Setups mit Ihrem Google-Konto eingeschaltet haben.
+  Ohne Konto liegen alle Daten nur auf Ihrem Gerät.
+</p>
+<div class="box">
+  Diese Funktionen kommen mit einem App-Update. Bietet Ihre App-Version sie noch nicht an,
+  haben Sie kein KartLab-Konto, und beim Anbieter liegen keine Daten von Ihnen, die gelöscht
+  werden müssten.
+</div>
+
+<h2>Weg 1: In der App (sofort)</h2>
+<ol>
+  <li>KartLab öffnen.</li>
+  <li><b>Einstellungen</b> → <b>Cloud und Bestenliste</b>.</li>
+  <li>Im Bereich <b>Konto</b> auf <b>Konto und Cloud-Daten löschen</b> tippen, bestätigen und
+      sich zur Sicherheit noch einmal mit Google anmelden. Dafür ist eine Internetverbindung nötig.</li>
+</ol>
+<p>
+  Ihr Konto und alle Cloud-Daten werden sofort gelöscht. Die Daten auf Ihrem Gerät bleiben
+  erhalten.
+</p>
+
+<h2>Weg 2: Ohne App, per E-Mail</h2>
+<p>
+  Wenn Sie die App nicht mehr installiert haben, schreiben Sie bitte von der E-Mail-Adresse
+  Ihres Google-Kontos, mit dem Sie sich in KartLab angemeldet haben, an
+  <a href="mailto:fsa.kartlab@gmail.com?subject=KartLab%20Konto%20l%C3%B6schen">fsa.kartlab@gmail.com</a>
+  mit dem Betreff „KartLab Konto löschen“. Wir löschen Ihr Konto mit allen Cloud-Daten
+  innerhalb von 30 Tagen und bestätigen Ihnen die Löschung per E-Mail. Ihr Google-Konto
+  selbst bleibt unberührt.
+</p>
+
+<h2>Was gelöscht wird</h2>
+<ul>
+  <li>Ihr Konto (Kontonummer, E-Mail-Adresse, Name und Profilbild-Adresse aus dem Google-Konto)</li>
+  <li>die Cloud-Sicherung (Sessions, Strecken, Basis-Setups, Wiki-Einträge, Einstellungen)</li>
+  <li>Ihre Einträge in der Online-Bestenliste und Ihren Spitznamen</li>
+  <li>Ihre für Auswertungen geteilten Setups</li>
+  <li>die gespeicherten Zustimmungen</li>
+</ul>
+
+<h2>Was nicht gelöscht wird</h2>
+<ul>
+  <li>Die Daten auf Ihrem Gerät. Diese löschen Sie, indem Sie die App deinstallieren oder unter
+      <i>Android-Einstellungen → Apps → KartLab → Speicher → Daten löschen</i>.</li>
+  <li>Aus den internen Systemen und Sicherungen von Google (Firebase) werden gelöschte Daten
+      nach dessen Auftragsverarbeitungsbedingungen spätestens nach 180 Tagen endgültig
+      entfernt.</li>
+</ul>
+
+<h2>Nur einzelne Teile löschen</h2>
+<p>
+  Ihre Einträge in der Online-Bestenliste oder Ihre geteilten Setups löschen Sie, indem Sie in
+  der App den jeweiligen Schalter ausschalten. Beim Abmelden werden beide ebenfalls gelöscht.
+  Die Cloud-Sicherung bleibt beim Ausschalten oder Abmelden bestehen; sie wird erst mit dem
+  Konto gelöscht.
+</p>
+
+<p>Weitere Informationen: <a href="../">Datenschutzerklärung</a></p>
+
+<footer>FSA RaceLab · KartLab · fsa.kartlab@gmail.com</footer>
+</div>
+</body>
+</html>
