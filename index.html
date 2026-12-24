@@ -48,8 +48,9 @@
 <div class="brand">KartLab</div>
 <h1>Datenschutzerklärung für die App KartLab</h1>
 <div class="meta">
-  App: <b>KartLab</b> · Paketname <code>com.kartlab.app</code> · Android<br>
-  Stand: 24. Dezember 2026
+  App: <b>KartLab</b> · Paketname <code>com.kartlab.app</code> · Android und Browser-Fassung
+  (kartlab-app.steffenade.de)<br>
+  Stand: [Datum Web-Start]
 </div>
 
 
@@ -80,6 +81,8 @@
       Spielzeiten, nie Ihren echten Namen oder Ihre E-Mail-Adresse (Abschnitt 8).</li>
   <li>Mit einem weiteren freiwilligen Schalter können Sie Setups und Zeiten ohne Namen für
       Auswertungen teilen (Abschnitt 9).</li>
+  <li>Die Browser-Fassung unter kartlab-app.steffenade.de funktioniert genauso; sie wird
+      über GitHub ausgeliefert und speichert Ihre Daten im Browser (Abschnitt 12).</li>
   <li>Es findet <b>kein</b> Tracking, <b>keine</b> Analyse, <b>keine</b> Werbung und
       <b>kein</b> Crash-Reporting durch Dritte statt.</li>
   <li>Eine Internetverbindung wird nur für optionale Zwecke genutzt: den Wetterabruf bei
@@ -534,7 +537,41 @@
   sowie von Nutzern freiwillig abgegebene Bewertungen.
 </p>
 
-<h2>12. Speicherdauer und Löschung</h2>
+<h2>12. Browser-Fassung (Web-App)</h2>
+<p>
+  KartLab gibt es zusätzlich als Browser-Fassung unter
+  <a href="https://kartlab-app.steffenade.de">kartlab-app.steffenade.de</a>, etwa für PC und
+  iPhone. Sie ist dieselbe App mit denselben freiwilligen Funktionen; alle Abschnitte dieser
+  Erklärung gelten für sie entsprechend. Abweichungen:
+</p>
+<ul>
+  <li><b>Auslieferung durch GitHub:</b> Die Seite wird über GitHub Pages der GitHub, Inc.
+      (USA) ausgeliefert. Beim Aufruf erhält GitHub technisch Ihre IP-Adresse und die
+      üblichen Verbindungsdaten und kann diese aus Sicherheitsgründen protokollieren.
+      Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der
+      Bereitstellung der Seite). GitHub ist unter dem EU-US Data Privacy Framework
+      zertifiziert (Art. 45 DSGVO). Weitere Informationen:
+      <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</li>
+  <li><b>Speicherung im Browser:</b> Ihre Daten liegen im Speicher Ihres Browsers
+      (IndexedDB, localStorage), automatische Sicherungen ebenfalls. Damit die App auch
+      offline startet, speichert der Browser die App-Dateien (Service Worker). Cookies setzt
+      KartLab nicht.</li>
+  <li><b>Datenverlust möglich:</b> Löschen Sie die Browserdaten oder entfernt der Browser sie
+      selbst (Safari kann Daten von Seiten löschen, die sieben Tage nicht genutzt wurden), sind
+      Daten ohne Cloud-Sicherung oder exportiertes Backup verloren.</li>
+  <li><b>Anmeldung:</b> Die Anmeldung mit Google läuft über ein Google-Fenster oder eine
+      Weiterleitung zu Google. Erst dabei lädt die Seite ein Skript von
+      <code>apis.google.com</code>; vorher wird nichts von Google geladen. Es gelten die Angaben
+      in Abschnitt 6.</li>
+  <li><b>Standort und Sensoren:</b> Standort (für Wetter und Streckenerkennung) und auf dem
+      iPhone der Neigungssensor für das Spiel werden nur nach Erlaubnis im Browser genutzt. Die
+      Neigungswerte werden nur auf dem Gerät verarbeitet und nicht gespeichert.</li>
+  <li><b>Löschen:</b> Lokale Daten löschen Sie über die Browser-Einstellungen
+      (Websitedaten für kartlab-app.steffenade.de). Konto und Cloud-Daten löschen Sie wie in
+      Abschnitt 13 beschrieben.</li>
+</ul>
+
+<h2>13. Speicherdauer und Löschung</h2>
 <h3>Auf dem Gerät</h3>
 <ul>
   <li>Alle Daten bleiben so lange auf dem Gerät, bis Sie sie in der App löschen
@@ -577,7 +614,7 @@
       ausreichend Zeit, Ihre Daten zu exportieren; danach werden alle Cloud-Daten gelöscht.</li>
 </ul>
 
-<h2>13. Ihre Rechte</h2>
+<h2>14. Ihre Rechte</h2>
 <p>
   Ihnen stehen nach der DSGVO die Rechte auf Auskunft (Art. 15), Berichtigung (Art. 16),
   Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit
@@ -592,7 +629,7 @@
   <i>Daten → Backup exportieren</i> (maschinenlesbares JSON) bzw.
   <i>Sessions als CSV</i>, Löschung über die Löschfunktionen in der App oder über
   <i>Android-Einstellungen → Apps → KartLab → Speicher → Daten löschen</i>; Konto und
-  Cloud-Daten löschen Sie wie in Abschnitt 12 beschrieben. Eine erteilte Einwilligung zur
+  Cloud-Daten löschen Sie wie in Abschnitt 13 beschrieben. Eine erteilte Einwilligung zur
   Cloud-Sicherung können Sie jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie
   den Schalter ausschalten; die vorhandene Cloud-Kopie entfernen Sie, indem Sie Ihr Konto
   löschen.
@@ -601,7 +638,7 @@
   Für Anfragen zu dieser Erklärung: kartlab@steffenade.de.
 </p>
 
-<h2>14. Datensicherheit</h2>
+<h2>15. Datensicherheit</h2>
 <p>
   Die Daten liegen im App-eigenen Speicherbereich, den Android gegenüber anderen Apps
   abschirmt; auf einem verschlüsselten Gerät sind sie Teil der Geräteverschlüsselung.
@@ -614,7 +651,7 @@
   Systemaktualisierungen und den Umgang mit exportierten Backups sind Sie selbst.
 </p>
 
-<h2>15. Kinder und Jugendliche</h2>
+<h2>16. Kinder und Jugendliche</h2>
 <p>
   Die App richtet sich an Kartsportler und deren Eltern und ist nicht auf Kinder unter
   13 Jahren ausgerichtet. Werden Daten Minderjähriger eingetragen – etwa der Name eines
@@ -626,7 +663,7 @@
   teilnehmen; dort erscheint ausschließlich der gewählte Spitzname, nie ein echter Name.
 </p>
 
-<h2>16. Änderungen dieser Erklärung</h2>
+<h2>17. Änderungen dieser Erklärung</h2>
 <p>
   Diese Erklärung wird angepasst, wenn sich die App ändert – insbesondere, falls künftig
   weitere Dienste, eine Bezahlfunktion, eine gemeinsame Auswertung oder Werbung eingebunden
@@ -637,7 +674,7 @@
 
 <footer>
   KartLab · Paketname <code>com.kartlab.app</code> ·
-  Stand 24.12.2026
+  Stand [Datum Web-Start]
 </footer>
 
 </div>
