@@ -49,7 +49,7 @@
 <h1>Datenschutzerklärung für die App KartLab</h1>
 <div class="meta">
   App: <b>KartLab</b> · Paketname <code>com.kartlab.app</code> · Android<br>
-  Stand: 23. Dezember 2026
+  Stand: 24. Dezember 2026
 </div>
 
 
@@ -178,6 +178,13 @@
         System-Dateidialog von Android verwendet; die App erhält Zugriff nur auf die
         von Ihnen ausgewählte Datei.</td>
     <td>nur bei Nutzung dieser Funktionen</td>
+  </tr>
+  <tr>
+    <td>Biometrie (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>)</td>
+    <td>werden von der Anmelde-Bibliothek von Google (Credential Manager) mitgebracht, damit
+        Android bei der Google-Anmeldung z.&nbsp;B. eine Bestätigung per Fingerabdruck anbieten
+        kann. KartLab selbst liest keine biometrischen Daten.</td>
+    <td>nur bei der Anmeldung, falls Android sie anbietet</td>
   </tr>
 </table>
 <p>
@@ -404,6 +411,21 @@
   Bestenliste.
 </p>
 <p>
+  Hochgeladen werden nur Spielrunden des Kontoinhabers (des Fahrers mit Ihrem Spitznamen bzw.
+  Ihrem in den Einstellungen eingetragenen Fahrernamen). Ist die Bestenliste eingeschaltet,
+  reicht die App beim Öffnen von „Strecke üben“ Ihre auf dem Gerät gespeicherte Bestzeit nach,
+  wenn sie online fehlt oder besser ist, auch wenn sie ohne Internet gefahren wurde. Bei
+  selbst aufgezeichneten Strecken mit gleicher Form wird die gemeinsame Liste der Strecke
+  verwendet; die aufgezeichnete GPS-Linie wird dabei nicht hochgeladen.
+</p>
+<p>
+  <b>Einträge melden:</b> Über „Melden“ öffnet die App eine vorbereitete E-Mail an den
+  Anbieter mit Strecke, Spitzname, Zeit und Kennung des gemeldeten Eintrags. Sie entscheiden
+  selbst, ob Sie sie absenden; dabei erhält der Anbieter Ihre E-Mail-Adresse und verwendet sie
+  nur zur Bearbeitung der Meldung. Einträge, die Sie ausblenden, werden nur auf Ihrem
+  Gerät gemerkt.
+</p>
+<p>
   <b>Spitzname:</b> Bitte wählen Sie einen Spitznamen, der nicht Ihr echter Name ist und
   keine Rückschlüsse auf Ihre Person zulässt. Beleidigende oder unpassende Spitznamen
   sowie offensichtlich unmögliche Zeiten werden entfernt.
@@ -614,7 +636,7 @@
 
 <footer>
   KartLab · Paketname <code>com.kartlab.app</code> ·
-  Stand 23.12.2026
+  Stand 24.12.2026
 </footer>
 
 </div>
