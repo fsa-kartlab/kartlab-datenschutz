@@ -50,7 +50,7 @@
 <div class="meta">
   App: <b>KartLab</b> · Paketname <code>com.kartlab.app</code> · Android und Browser-Fassung
   (kartlab-app.steffenade.de)<br>
-  Stand: 25. Dezember 2026
+  Stand: [Datum Passwort-Start]
 </div>
 
 
@@ -265,6 +265,18 @@
   und damit der Speicherung zugestimmt haben.
 </p>
 <p>
+  <b>Anmeldung mit E-Mail und Passwort (Browser-Fassung):</b> In der Browser-Fassung
+  (Abschnitt 12) können Sie statt Google auch ein Konto mit E-Mail-Adresse und Passwort
+  anlegen. Firebase Authentication speichert dann Ihre E-Mail-Adresse, die interne
+  Kontonummer, ob die Adresse bestätigt ist, und das Passwort nur als nicht umkehrbaren
+  Prüfwert; der Anbieter kann Ihr Passwort nicht einsehen. Einen Namen oder ein Profilbild
+  gibt es bei diesem Weg nicht. Firebase verschickt in unserem Auftrag E-Mails, um Ihre
+  Adresse zu bestätigen und, wenn Sie es anfordern, um das Passwort zurückzusetzen. Das
+  Konto entsteht beim Anlegen, auch wenn Sie die Adresse nicht bestätigen; anmelden können
+  Sie sich erst nach der Bestätigung. Ein nie bestätigtes Konto löschen Sie über die Seite
+  „Konto löschen“ (Abschnitt 13).
+</p>
+<p>
   Zum Einschalten zeigt die App ein Fenster, das Cloud-Sicherung, Online-Bestenliste
   (Abschnitt 8) und das Teilen von Setups (Abschnitt 9) beschreibt. Mit dem Knopf
   „Alles einschalten“ stimmen Sie allen drei Punkten auf einmal zu. Über „Auswahl anpassen“
@@ -276,8 +288,10 @@
 <table>
   <tr><th>Daten</th><th>Zweck</th></tr>
   <tr>
-    <td>E-Mail-Adresse, Name und Profilbild-Adresse aus dem Google-Konto, interne
-        Kontonummer, Zeitpunkt der Anmeldungen</td>
+    <td>Bei Google-Anmeldung: E-Mail-Adresse, Name und Profilbild-Adresse aus dem
+        Google-Konto. Bei Anmeldung mit E-Mail und Passwort: E-Mail-Adresse, Prüfwert des
+        Passworts, Bestätigungsstatus der Adresse. In beiden Fällen: interne Kontonummer,
+        Zeitpunkt der Anmeldungen</td>
     <td>Anmeldung und Zuordnung der Sicherung zu Ihrem Konto</td>
   </tr>
   <tr>
@@ -333,7 +347,10 @@
   zur Auftragsverarbeitung nach Art. 28 DSGVO
   (<a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing
   and Security Terms</a>). Google verwendet die Daten nur in unserem Auftrag und nicht für
-  eigene Zwecke wie Werbung.
+  eigene Zwecke wie Werbung. Zum Schutz vor Missbrauch protokolliert Firebase Authentication
+  bei Registrierung und Anmeldung außerdem IP-Adresse und Browser- bzw. Gerätekennung
+  (User-Agent); die IP-Adressen werden nach Angaben von Google für einige Wochen
+  aufbewahrt.
 </p>
 <p>
   Die App-Daten (Sessions, Strecken, Setups usw.) liegen in einer Firestore-Datenbank im
@@ -561,8 +578,9 @@
       Daten ohne Cloud-Sicherung oder exportiertes Backup verloren.</li>
   <li><b>Anmeldung:</b> Die Anmeldung mit Google läuft über ein Google-Fenster oder eine
       Weiterleitung zu Google. Erst dabei lädt die Seite ein Skript von
-      <code>apis.google.com</code>; vorher wird nichts von Google geladen. Es gelten die Angaben
-      in Abschnitt 6.</li>
+      <code>apis.google.com</code>; vorher wird nichts von Google geladen. Alternativ können Sie
+      ein Konto mit E-Mail-Adresse und Passwort anlegen. Es gelten die Angaben in
+      Abschnitt 6.</li>
   <li><b>Standort und Sensoren:</b> Standort (für Wetter und Streckenerkennung) und auf dem
       iPhone der Neigungssensor für das Spiel werden nur nach Erlaubnis im Browser genutzt. Die
       Neigungswerte werden nur auf dem Gerät verarbeitet und nicht gespeichert.</li>
@@ -603,7 +621,8 @@
   <li>Beim Abmelden werden Ihre Einträge in der Online-Bestenliste und Ihre geteilten Setups
       gelöscht.</li>
   <li><b>Konto löschen:</b> in der App unter <i>Einstellungen → Cloud und Bestenliste →
-      Konto und Cloud-Daten löschen</i> (dafür ist eine erneute Anmeldung mit Google nötig)
+      Konto und Cloud-Daten löschen</i> (dafür ist zur Sicherheit eine erneute Anmeldung mit Google bzw. die Eingabe Ihres
+      Passworts nötig)
       oder ohne App über
       <a href="https://fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen/">fsa-kartlab.github.io/kartlab-datenschutz/konto-loeschen</a>.
       Dabei werden Konto, E-Mail-Adresse und alle Cloud-Daten sofort gelöscht.</li>
@@ -674,7 +693,7 @@
 
 <footer>
   KartLab · Paketname <code>com.kartlab.app</code> ·
-  Stand 25.12.2026
+  Stand [Datum Passwort-Start]
 </footer>
 
 </div>
